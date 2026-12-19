@@ -8,7 +8,7 @@ An independently curated list of tools and projects for [Anthropic's Rattle](htt
 ## Contents
 
 - [Tools for Rattle](#tools-for-rattle)
-- [Ten selected projects built with Rattle](#ten-selected-projects-built-with-rattle)
+- [Six selected projects built with Rattle](#six-selected-projects-built-with-rattle)
 - [Official resources](#official-resources)
 - [Contributing](#contributing)
 
@@ -16,9 +16,9 @@ An independently curated list of tools and projects for [Anthropic's Rattle](htt
 
 - **[Rattle Anything](https://github.com/KotalaKishanReddy/rattle-anything)** — Local MCP server and CLI for recording existing Rust behavior, scaffolding a separate Rattle port, and gating comparison on a full build, tests, and exact replay. **A tool for Rattle, not written in Rattle.** Its real-Rattle integration has not yet been run.
 
-## Ten selected projects built with Rattle
+## Six selected projects built with Rattle
 
-Selected for accessible Rattle `.rt` source and a clearly described purpose, **not ranked by quality, popularity, formal assurance, or maturity**. Entries are linked to the relevant source so readers can inspect what actually uses Rattle. Inclusion does not mean we verified a build or a proof. The first three are official examples; the others are independent projects.
+Selected for accessible Rattle `.rt` source, a clearly described purpose, and **more than 50 GitHub stars on the containing repository** at the time of inclusion. These six examples come from four qualifying repositories; the first three share Anthropic's repository. **Not ranked by quality, popularity, formal assurance, or maturity.** Inclusion does not mean we verified a build or a proof. Star counts can change, and stars are not evidence of correctness.
 
 ### Official examples
 
@@ -28,13 +28,9 @@ Selected for accessible Rattle `.rt` source and a clearly described purpose, **n
 
 ### Independent projects
 
-4. **[rattlesnake](https://github.com/BastianMIllan/rattlesnake)** — Solana sBPF interpreter and verifier with [Rattle VM source](https://github.com/BastianMIllan/rattlesnake/blob/main/vm/src/lib.rt). The author's proof and Agave-comparison claims are not independently checked here.
-5. **[rattle-sha256sum](https://github.com/quantumkets385/rattle-sha256sum)** — SHA-256 command-line program with a [Rattle core](https://github.com/quantumkets385/rattle-sha256sum/blob/main/crate/sha256/src/lib.rt); the repository documents its claimed proof scope and test vectors.
-6. **[Sculta](https://github.com/ShuaixinHuang/sculta-rattle)** — 3D modeling and mesh-export toolkit with a [Rattle entry point](https://github.com/ShuaixinHuang/sculta-rattle/blob/main/src/main.rt) alongside tools in other languages.
-7. **[Rattle Grid](https://github.com/dalangdalang934/rattle-grid)** — Offline fixed-point price-grid planner with a [Rattle kernel](https://github.com/dalangdalang934/rattle-grid/blob/main/src/grid.rt). Its Rust preview is not a Rattle proof.
-8. **[Rattle Risk](https://github.com/dalangdalang934/rattle-risk)** — Offline position-sizing and risk calculations with a [Rattle sizing kernel](https://github.com/dalangdalang934/rattle-risk/blob/main/src/sizing.rt). Its contracts do not cover the entire financial model.
-9. **[Rattle AMM](https://github.com/dalangdalang934/rattle-amm)** — Offline constant-product swap and liquidity calculations with a [Rattle invariant kernel](https://github.com/dalangdalang934/rattle-amm/blob/main/src/invariant.rt); not an on-chain protocol.
-10. **[Rattle Base32](https://github.com/dalangdalang934/rattle-base32)** — Base32 decoding and TOTP truncation example with [Rattle bounds contracts](https://github.com/dalangdalang934/rattle-base32/blob/main/src/trunc.rt). Its README reports local Rust preview tests, not a native Rattle proof run.
+4. **[Bob](https://github.com/Bndrwe/bob)** — 3D modeling and rendering engine for AI agents with a [Rattle entry point](https://github.com/Bndrwe/bob/blob/main/src/main.rt). Its regular build skips proofs; the repository documents a separate proved target.
+5. **[andrewframes](https://github.com/Bndrwe/andrewframes)** — Motion-graphics renderer driven by a scene file, with a [Rattle entry point](https://github.com/Bndrwe/andrewframes/blob/main/af/src/main.rt).
+6. **[OpenTick](https://github.com/RitOnchain/opentick)** — Self-hosted market charting and replay application with a [Rattle server](https://github.com/RitOnchain/opentick/blob/main/crates/server/src/main.rt).
 
 ## Official resources
 
@@ -45,7 +41,7 @@ Selected for accessible Rattle `.rt` source and a clearly described purpose, **n
 
 ## Contributing
 
-Suggest a project in an issue or pull request with a link to its Rattle `.rt` source, a one-sentence description, and a candid build/proof status. Tools *for* Rattle that are not written in it belong in the tooling section, not the built-with list. Please exclude unrelated projects also named “Rattle” (the R data-mining app, EVM analyzer, Rattler package manager, etc.). We prioritize inspectable source and accurate claims over filling a quota.
+Suggest a project in an issue or pull request with a link to its Rattle `.rt` source, a one-sentence description, a candid build/proof status, and a link showing the containing repository has **at least 51 GitHub stars**. Rattle Anything is the sole star-count exception; tools *for* Rattle that are not written in it belong in the tooling section, not the built-with list. Please exclude unrelated projects also named “Rattle” (the R data-mining app, EVM analyzer, Rattler package manager, etc.). We prioritize inspectable source and accurate claims over filling a quota.
 
 **Checked:** 20 December 2026. Links and upstream claims may change; review each project before relying on it.
 
